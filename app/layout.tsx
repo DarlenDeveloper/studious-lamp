@@ -9,6 +9,7 @@ import "./logo.css";
 import "./simplify.css";
 import "./dark-sidebar.css";
 import "./true-black.css";
+import "./chart-polish.css";
 
 export const metadata: Metadata = {
   title: "UIA | Investment Facilitation Platform",
