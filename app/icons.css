@@ -1,0 +1,5 @@
+.app-shell svg path,
+.choose-shell svg path,
+.loading-page svg path {
+  stroke: currentColor;
+}
