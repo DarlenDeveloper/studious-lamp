@@ -13,7 +13,12 @@ import "./chart-polish.css";
 
 export const metadata: Metadata = {
   title: "UIA | Investment Facilitation Platform",
-  description: "Illustrative demonstration of UIA's investment facilitation workspace."
+  description: "Illustrative demonstration of UIA's investment facilitation workspace.",
+  icons: {
+    icon: "/uia-logo.png",
+    shortcut: "/uia-logo.png",
+    apple: "/uia-logo.png"
+  }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
